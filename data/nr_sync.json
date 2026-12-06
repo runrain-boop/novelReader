@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updated_at": "2026-12-06T10:35:08.001Z",
+  "updated_at": "2026-12-06T10:35:17.216Z",
   "library": [
     {
       "bid": "bk17811569900970gan",
@@ -65173,9 +65173,9 @@
       "notionSyncedAt": 0,
       "metaAt": "2026-11-10T09:23:17.511Z",
       "notes": [],
-      "posIdx": 686,
-      "posPidx": 12,
-      "posAt": "2026-12-06T10:34:52.507Z",
+      "posIdx": 687,
+      "posPidx": 0,
+      "posAt": "2026-12-06T10:35:13.708Z",
       "statusAt": "2026-12-01T10:34:40.182Z",
       "statusNote": "",
       "rating": 0,
@@ -74982,7 +74982,8 @@
       683,
       684,
       685,
-      686
+      686,
+      687
     ],
     "https://www.52shuku.net/xiandaidushi/h0RW.html": [
       0,

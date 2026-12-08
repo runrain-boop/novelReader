@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updated_at": "2026-12-08T08:24:57.837Z",
+  "updated_at": "2026-12-08T08:25:07.979Z",
   "library": [
     {
       "bid": "bk17811569900970gan",
@@ -65164,10 +65164,10 @@
       "author": "桉柏",
       "intro": "",
       "url": "https://czbooks.net/n/skg2jda9h4j#chapter-list",
-      "status": "reading",
+      "status": "done",
       "pubStatus": "",
       "startDate": "2026-11-10",
-      "finishDate": "",
+      "finishDate": "2026-12-08",
       "review": "",
       "notionPageId": "",
       "notionSyncedAt": 0,
@@ -65176,7 +65176,7 @@
       "posIdx": 819,
       "posPidx": 4,
       "posAt": "2026-12-08T08:24:56.938Z",
-      "statusAt": "2026-12-01T10:34:40.182Z",
+      "statusAt": "2026-12-08T08:25:04.522Z",
       "statusNote": "",
       "rating": 0,
       "addedAt": "2026-11-10T09:23:03.605Z",

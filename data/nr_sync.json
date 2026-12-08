@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updated_at": "2026-12-08T08:25:45.249Z",
+  "updated_at": "2026-12-08T08:25:50.372Z",
   "library": [
     {
       "bid": "bk17811569900970gan",
@@ -65169,8 +65169,8 @@
       "startDate": "2026-11-10",
       "finishDate": "2026-12-08",
       "review": "",
-      "notionPageId": "",
-      "notionSyncedAt": 0,
+      "notionPageId": "430d11e1-256c-813d-ba51-ff872273a72d",
+      "notionSyncedAt": 1796718346890,
       "metaAt": "2026-12-08T08:25:41.784Z",
       "notes": [],
       "posIdx": 819,
